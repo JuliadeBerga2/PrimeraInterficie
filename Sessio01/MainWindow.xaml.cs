@@ -23,6 +23,50 @@ namespace Sessio01
         public MainWindow()
         {
             InitializeComponent();
+
+            Grid elMeuGrid = new Grid();
+            this.Content = elMeuGrid;
+
+            Button elMeuButton = new Button();
+            //elMeuGrid.Children.Add(elMeuButton);
+
+            elMeuButton.Width = 150;
+            elMeuButton.Height = 75;
+            elMeuButton.Background = Brushes.Blue;
+
+
+
+            WrapPanel elMeuWrapPanel = new WrapPanel();
+
+            TextBlock txt1 = new TextBlock();
+
+            txt1.Text = "Hola";
+            txt1.Background = Brushes.Red;
+
+            elMeuWrapPanel.Children.Add(txt1);
+
+
+            TextBlock txt2 = new TextBlock();
+
+            txt2.Text = "Clica";
+            txt2.Background = Brushes.Yellow;
+
+            elMeuWrapPanel.Children.Add(txt2);
+
+
+            TextBlock txt3 = new TextBlock();
+
+            txt3.Text = "Adeu";
+            txt3.Background = Brushes.Green;
+
+            elMeuWrapPanel.Children.Add(txt3);
+
+
+            elMeuButton.Content = elMeuWrapPanel;
+
+
+            elMeuGrid.Children.Add(elMeuButton);
+
         }
     }
 }
