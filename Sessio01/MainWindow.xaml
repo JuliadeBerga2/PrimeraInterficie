@@ -5,9 +5,18 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Sessio01"
         mc:Ignorable="d"
-        Title="La meva primera interfície" Height="450" Width="800">
-    <Grid>
-        <TextBlock HorizontalAlignment="Left" Margin="173,70,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Height="35" Width="85"/>
+        Title="La meva primera interfície" Height="600" Width="520">
+    <StackPanel>
+        
+        <Label Content="Nom"></Label>
+        <TextBlock Width="100" Height="30" Text="{Binding Path=Nom, Mode=TwoWay}"></TextBlock>
 
-    </Grid>
+        <Label Content="Cognom"></Label>
+        <TextBlock Width="100" Height="30" Text="{Binding Path=Cognom, Mode=TwoWay}"></TextBlock>
+
+        <Label Content="Nom_Complet"></Label>
+        <TextBlock Width="100" Height="30" Text="{Binding Path=Nom_Complet, Mode=TwoWay}"></TextBlock>
+
+
+    </StackPanel>
 </Window>
